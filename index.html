@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Персональный сайт Якова Жаркова: учёба, игры, музыка, манга и веб-разработка.">
+  <title>Яков Жарков — обо мне</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">ЯКОВ<span>✳</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="active" href="index.html">Главная</a>
+        <a href="interests.html">Мои интересы</a>
+        <a href="#music">Музыка</a>
+        <a href="#video">Видео</a>
+      </nav>
+      <span class="student-tag">ИСПР 25/11 · STUDENT</span>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="intro">
+      <p class="eyebrow">PERSONAL WEBSITE / 2026</p>
+      <h1>Привет, я <span>Яков</span> 👋</h1>
+      <p>Студент, который учится создавать сайты, любит компьютерные игры, мангу и хорошую музыку. Здесь немного обо мне — в пяти CSS Grid bento-композициях.</p>
+    </section>
+
+    <!-- Вариант 5: главная плитка занимает несколько ячеек, рядом боковые карточки и отдельный нижний ряд. -->
+    <section class="composition-section">
+      <div class="composition-heading">
+        <div><span class="composition-number">05</span><h2>Главная плитка + боковые карточки</h2></div>
+        <p>Большой блок, две боковые карточки и нижний ряд</p>
+      </div>
+      <div class="bento bento-five">
+        <article class="tile tile-main">
+          <div class="tile-copy">
+            <span class="tile-kicker">ОБО МНЕ</span>
+            <h3>Хочу создавать<br>крутые цифровые вещи.</h3>
+            <p>Изучаю HTML и CSS, экспериментирую с дизайном и постепенно иду к frontend-разработке.</p>
+            <a class="tile-link" href="interests.html">Больше обо мне <span aria-hidden="true">↗</span></a>
+          </div>
+          <img src="assets/images/photo.jpg" alt="Рабочее место с компьютером и подсветкой">
+        </article>
+        <article class="tile tile-side tile-purple">
+          <span class="tile-kicker">СЕЙЧАС ИЗУЧАЮ</span><strong>HTML<br>+ CSS</strong><span class="tile-emoji">💻</span>
+        </article>
+        <article class="tile tile-side tile-lime">
+          <span class="tile-kicker">МОЯ ЦЕЛЬ</span><strong>Frontend<br>developer</strong><span class="tile-emoji">🚀</span>
+        </article>
+        <article class="tile tile-bottom tile-dark">
+          <span class="tile-emoji">🎮</span><div><span class="tile-kicker">ВНЕ УЧЁБЫ</span><h3>Игры, манга и музыка</h3></div>
+        </article>
+        <article class="tile tile-bottom tile-orange">
+          <span class="tile-emoji">⚡</span><div><span class="tile-kicker">МОЙ ПОДХОД</span><h3>Учиться на практике</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Вариант 4: большая плитка слева, малые справа, нижний ряд разделён. -->
+    <section class="composition-section">
+      <div class="composition-heading">
+        <div><span class="composition-number">04</span><h2>Боковая колонка</h2></div>
+        <p>Одна высокая плитка слева и несколько небольших справа</p>
+      </div>
+      <div class="bento bento-four">
+        <article class="tile tile-tall tile-photo">
+          <img src="assets/images/game-1.jpg" alt="Кадр из компьютерной игры с персонажем на открытой местности">
+          <div><span class="tile-kicker">МОЁ ХОББИ</span><h3>Компьютерные игры</h3><p>Люблю погружаться в игровые миры, исследовать карты и проходить интересные миссии.</p></div>
+        </article>
+        <article class="tile tile-small tile-lime"><span class="tile-emoji">📚</span><span class="tile-kicker">ЧИТАЮ</span><h3>Манга</h3></article>
+        <article class="tile tile-small tile-purple"><span class="tile-emoji">🎧</span><span class="tile-kicker">СЛУШАЮ</span><h3>Музыка</h3></article>
+        <article class="tile tile-small tile-orange"><span class="tile-emoji">🧠</span><span class="tile-kicker">ПРОКАЧИВАЮ</span><h3>Новые навыки</h3></article>
+        <article class="tile tile-small tile-blue"><span class="tile-emoji">🕹️</span><span class="tile-kicker">ОТДЫХАЮ</span><h3>Гейминг</h3></article>
+        <article class="tile tile-bottom tile-dark"><span class="tile-emoji">🛠️</span><div><span class="tile-kicker">В БУДУЩЕМ</span><h3>JavaScript и реальные проекты</h3></div></article>
+        <article class="tile tile-bottom tile-lime"><span class="tile-emoji">🌐</span><div><span class="tile-kicker">МОЯ СФЕРА</span><h3>Веб-разработка</h3></div></article>
+      </div>
+    </section>
+
+    <!-- Вариант 3: широкие и узкие блоки меняют положение от строки к строке. -->
+    <section class="composition-section">
+      <div class="composition-heading">
+        <div><span class="composition-number">03</span><h2>Чередование акцента</h2></div>
+        <p>Широкие и узкие блоки меняются местами в каждой строке</p>
+      </div>
+      <div class="bento bento-three">
+        <article class="tile tile-wide tile-video" id="video">
+          <div><span class="tile-kicker">GAMEPLAY</span><h3>Немного игрового процесса</h3><p>Короткий фрагмент видео из моей игровой подборки.</p></div>
+          <video controls preload="metadata" playsinline poster="assets/images/video-poster.jpg">
+            <source src="assets/video/gameplay.mp4" type="video/mp4">
+            <track src="assets/video/captions-ru.vtt" kind="captions" srclang="ru" label="Русские субтитры" default>
+            Ваш браузер не поддерживает видео.
+          </video>
+        </article>
+        <article class="tile tile-narrow tile-lime"><span class="tile-emoji">🎯</span><span class="tile-kicker">FOCUS</span><h3>Новые челленджи</h3></article>
+        <article class="tile tile-narrow tile-purple"><span class="tile-emoji">🎨</span><span class="tile-kicker">CREATIVE</span><h3>Визуальный стиль</h3></article>
+        <article class="tile tile-wide tile-code">
+          <div><span class="tile-kicker">LEARNING MODE</span><h3>От первых тегов к полноценным сайтам</h3><p>Мне нравится видеть результат своей работы в браузере: меняю код, обновляю страницу и сразу замечаю разницу.</p></div>
+          <img src="assets/images/code.svg" alt="Иллюстрация окна с программным кодом">
+        </article>
+        <article class="tile tile-narrow tile-orange"><span class="tile-emoji">📱</span><span class="tile-kicker">NEXT STEP</span><h3>Адаптивность</h3></article>
+        <article class="tile tile-narrow tile-blue"><span class="tile-emoji">⚙️</span><span class="tile-kicker">PRACTICE</span><h3>Пробовать новое</h3></article>
+      </div>
+    </section>
+
+    <!-- Вариант 2: высокая плитка слева, справа несколько ячеек, внизу общая полоса. -->
+    <section class="composition-section" id="music">
+      <div class="composition-heading">
+        <div><span class="composition-number">02</span><h2>Высокая плитка слева</h2></div>
+        <p>Слева — главный блок, справа — небольшие карточки, снизу — общая полоса</p>
+      </div>
+      <div class="bento bento-two">
+        <article class="tile tile-tall tile-music">
+          <img src="assets/images/cover.jpg" alt="Обложка плейлиста с музыкальными инструментами">
+          <div><span class="tile-kicker">MY PLAYLIST</span><h3>Музыка на каждый день</h3><p>Треки, которые включаю по дороге, во время отдыха или когда занимаюсь своими делами.</p></div>
+        </article>
+        <article class="tile tile-mini tile-purple"><span class="tile-kicker">01 / EMINEM</span><h3>Godzilla</h3><audio controls preload="none"><source src="assets/audio/track1.mp3" type="audio/mpeg"></audio></article>
+        <article class="tile tile-mini tile-lime"><span class="tile-kicker">02 / GORILLAZ</span><h3>Feel Good Inc.</h3><audio controls preload="none"><source src="assets/audio/track2.mp3" type="audio/mpeg"></audio></article>
+        <article class="tile tile-mini tile-orange"><span class="tile-kicker">03 / ARCTIC MONKEYS</span><h3>Do I Wanna Know?</h3><audio controls preload="none"><source src="assets/audio/track3.mp3" type="audio/mpeg"></audio></article>
+        <article class="tile tile-mini tile-blue"><span class="tile-kicker">ON REPEAT</span><h3>Любимые треки</h3><span class="tile-emoji">🔊</span></article>
+        <article class="tile tile-strip tile-dark"><span class="tile-emoji">🎵</span><div><span class="tile-kicker">SOUNDTRACK OF MY DAY</span><h3>У каждого дня свой саундтрек</h3></div><span class="strip-note">PLAY IT LOUD</span></article>
+      </div>
+    </section>
+
+    <!-- Вариант 1: узкий и широкий блоки сверху, асимметричный средний ряд, широкая плитка снизу. -->
+    <section class="composition-section">
+      <div class="composition-heading">
+        <div><span class="composition-number">01</span><h2>Акцентные строки</h2></div>
+        <p>Узкий и широкий блоки сверху, асимметричный центр и широкая плитка снизу</p>
+      </div>
+      <div class="bento bento-one">
+        <article class="tile tile-top-small tile-lime"><span class="tile-emoji">👾</span><span class="tile-kicker">PLAYER</span><h3>Игры</h3></article>
+        <article class="tile tile-top-wide tile-purple"><span class="tile-kicker">MY INTERESTS</span><h3>Вдохновение можно найти где угодно</h3><p>В играх, музыке, историях и даже в обычных повседневных вещах.</p></article>
+        <article class="tile tile-mid-wide tile-orange"><span class="tile-emoji">📖</span><div><span class="tile-kicker">STORIES</span><h3>Манга и персонажи</h3></div></article>
+        <article class="tile tile-mid-small tile-blue"><span class="tile-emoji">🎧</span><span class="tile-kicker">MUSIC</span></article>
+        <article class="tile tile-mid-small tile-dark"><span class="tile-emoji">💡</span><span class="tile-kicker">IDEAS</span></article>
+        <article class="tile tile-bottom-wide tile-feature">
+          <div><span class="tile-kicker">MY NEXT LEVEL</span><h3>Моя цель — стать frontend-разработчиком</h3><p>Постепенно изучать технологии, собирать портфолио и создавать проекты, которыми можно гордиться.</p></div>
+          <a class="tile-link" href="interests.html">Мои интересы <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div><p class="eyebrow">LET'S CONNECT</p><h2>Спасибо, что заглянул!</h2><p>Это мой небольшой сайт-портфолио и одновременно практика по CSS Grid.</p></div>
+      <div class="contact-details"><p><span>EMAIL</span><a href="mailto:sortokoshi@yandex.ru">sortokoshi@yandex.ru</a></p><p><span>GROUP</span>ИСПР 25/11</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 Яков Жарков</p><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>
